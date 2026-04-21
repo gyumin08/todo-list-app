@@ -14,8 +14,9 @@ This is a simple, interactive to-do list web application built with HTML, CSS, a
 - CSS
 - JavaScript
 
-## How to Run
-Open the `index.html` file in your web browser. You can add tasks, and they will appear in the list below. Clicking a task marks it complete; clicking the delete button removes it.
+## Live Demo
+Visit the deployed website:
+https://gyumin-todo-list-app.vercel.app/
 
 ## Author
 Gyumin Kim
